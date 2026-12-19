@@ -188,15 +188,22 @@ If your backend runs on a different port or host, update this value accordingly.
 
 ## 📡 API Endpoints
 
-All endpoints are prefixed with `/api/tasks`.
+### Health Check
 
-| Method | Endpoint | Description | Request Body | Success Response |
-|--------|----------|-------------|--------------|------------------|
-| `GET` | `/` | Home / health check | — | `{ success: true, message: "TaskFlow API is running!" }` |
-| `GET` | `/tasks` | Get all tasks (newest first) | — | `{ success: true, count: N, data: [Task] }` |
-| `POST` | `/tasks` | Create a new task | `{ title, description, priority, status, dueDate }` | `{ success: true, message, data: Task }` |
-| `PUT` | `/tasks/:id` | Update a task (full or partial) | Any subset of task fields | `{ success: true, message, data: Task }` |
-| `DELETE` | `/tasks/:id` | Delete a task | — | `{ success: true, message }` |
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Check whether the API server is running |
+
+### Task APIs
+
+All task endpoints use the `/api/tasks` prefix.
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/tasks` | Get all tasks |
+| POST | `/api/tasks` | Create a new task |
+| PUT | `/api/tasks/:id` | Update a task |
+| DELETE | `/api/tasks/:id` | Delete a task |
 
 ### Task Schema
 
@@ -236,12 +243,12 @@ Overview displaying task statistics, task list, priorities, and statuses.
 ### 2. Add Task Modal
 Form for creating a new task with title, description, priority, status, and due date.
 
-![Add Task Form](screenshots/add-task.png)
+![Add Task Form](screenshots/Add-Task.png)
 
 ### 3. Search and Filter Tasks
 Demonstration of searching and filtering tasks.
 
-![Search and Filter](screenshots/search-filter.png)
+![Search and Filter](screenshots/Search filter.png)
 
 ---
 
