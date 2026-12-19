@@ -78,7 +78,7 @@ TaskFlow/
 └── server/                 # Node.js/Express backend
     ├── server.js           # Express app entry point
     ├── package.json        # Backend dependencies
-    ├── .env                # Environment variables (local)
+    ├── .env.example        # Sample environment variables
     ├── config/
     │   └── db.js           # MongoDB connection
     ├── controllers/
@@ -110,7 +110,7 @@ TaskFlow/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/gsk-7-hub/TaskFlow.git
 cd TaskFlow
 ```
 
@@ -224,17 +224,24 @@ All endpoints are prefixed with `/api/tasks`.
   "updatedAt": "2024-01-10T10:00:00.000Z"
 }
 ```
-
 ---
 
 ## 📷 Screenshots
 
-*(Add screenshots here showing: dashboard with task list, add task modal, task card with status dropdown, empty state)*
+### 1. TaskFlow Dashboard
+Overview displaying task statistics, task list, priorities, and statuses.
 
-- **Dashboard:** Overview with statistics cards and task list
-- **Add Task Modal:** Form for creating a new task
-- **Task Card:** Individual task with status dropdown, edit, and delete buttons
-- **Empty State:** Displayed when no tasks match search/filter
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### 2. Add Task Modal
+Form for creating a new task with title, description, priority, status, and due date.
+
+![Add Task Form](screenshots/add-task.png)
+
+### 3. Search and Filter Tasks
+Demonstration of searching and filtering tasks.
+
+![Search and Filter](screenshots/search-filter.png)
 
 ---
 
