@@ -248,7 +248,7 @@ Form for creating a new task with title, description, priority, status, and due 
 ### 3. Search and Filter Tasks
 Demonstration of searching and filtering tasks.
 
-![Search and Filter](screenshots/Search filter.png)
+![Search and Filter](screenshots/search-filter.png)
 
 ---
 
